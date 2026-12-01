@@ -1,6 +1,6 @@
 package Solution.Recursion;
 import java.util.Scanner;
-public class HelloWorld_nTimes {
+public class  HelloWorld_nTimes {
     static void fun(int n ){
         if( n==0) return;
         System.out.println("Hello World");
