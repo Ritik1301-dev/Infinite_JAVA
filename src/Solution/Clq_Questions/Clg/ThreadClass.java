@@ -1,8 +1,8 @@
 package Solution.Clq_Questions.Clg;
 
 
-class Hi{
-    public void show(){
+class Hi extends Thread{
+    public void run(){
        for (int i=0;i<=5;i++){
            System.out.println("Hi");
            try{
@@ -15,8 +15,8 @@ class Hi{
     }
 }
 
-class Hello{
-    public void show(){
+class Hello extends Thread{
+    public void run(){
         for (int i=0;i<=5;i++){
             System.out.println("Hello");
             try{
@@ -34,8 +34,8 @@ public class ThreadClass {
     public static void main(String[] args) {
         Hi hi = new Hi();
         Hello hello = new Hello();
-        hi.show();
-        hello.show();
+        hi.start();
+        hello.start();
     }
 }
 
